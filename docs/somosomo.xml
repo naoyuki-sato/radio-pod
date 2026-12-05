@@ -7,6 +7,12 @@
 			<url>https://naoyuki-sato.github.io/radio-pod/somosomo_300x300.jpg</url>
 		</image>
 		<item>
+			<title>2026/12/05 放送回</title>
+			<enclosure length="20110506" type="audio/mp4" url="https://naoyuki-sato.github.io/radio-pod/somosomo/FMT_202612051700_202612051755.m4a"/>
+			<guid isPermaLink="true">https://naoyuki-sato.github.io/radio-pod/somosomo/FMT_202612051700_202612051755.m4a</guid>
+			<pubDate>Sat, 05 Dec 2026 08:00:00 -0000</pubDate>
+		</item>
+		<item>
 			<title>2026/11/28 放送回</title>
 			<enclosure length="20110542" type="audio/mp4" url="https://naoyuki-sato.github.io/radio-pod/somosomo/FMT_202611281700_202611281755.m4a"/>
 			<guid isPermaLink="true">https://naoyuki-sato.github.io/radio-pod/somosomo/FMT_202611281700_202611281755.m4a</guid>
