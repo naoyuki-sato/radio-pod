@@ -7,6 +7,12 @@
 			<url>https://naoyuki-sato.github.io/radio-pod/snack_300x300.jpg</url>
 		</image>
 		<item>
+			<title>2026/12/26 放送回</title>
+			<enclosure length="20110558" type="audio/mp4" url="https://naoyuki-sato.github.io/radio-pod/snack/FMT_202612261600_202612261655.m4a"/>
+			<guid isPermaLink="true">https://naoyuki-sato.github.io/radio-pod/snack/FMT_202612261600_202612261655.m4a</guid>
+			<pubDate>Sat, 26 Dec 2026 08:00:00 -0000</pubDate>
+		</item>
+		<item>
 			<title>2026/12/19 放送回</title>
 			<enclosure length="20110538" type="audio/mp4" url="https://naoyuki-sato.github.io/radio-pod/snack/FMT_202612191600_202612191655.m4a"/>
 			<guid isPermaLink="true">https://naoyuki-sato.github.io/radio-pod/snack/FMT_202612191600_202612191655.m4a</guid>
